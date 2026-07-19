@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local runtime data and indexes
+data/
+indexes/
+*.sqlite3
+
+# Generated documents and diagrams
+sample-output/
+generated-samples/
+*.mmd
+*.puml
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
